@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InOrder/InOrder.vcxproj" />
+  <Project Path="Project2/Project2.vcxproj" />
+</Solution>
